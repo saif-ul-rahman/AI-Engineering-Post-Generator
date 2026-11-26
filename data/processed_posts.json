@@ -1,0 +1,178 @@
+
+[
+  {
+    "post_text": "Generative AI is changing the future of software development.\nDevelopers can build intelligent applications using Large Language Models.\nUnderstanding prompts, embeddings, RAG, and evaluation is important.\nThe real opportunity is solving real-world problems with AI.\nWhat are you building with Generative AI?",
+    "likes": 1250,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Generative AI", "AI Engineering"]
+  },
+  {
+    "post_text": "Machine Learning is more than training models.\nIt is about understanding data and discovering meaningful patterns.\nPython libraries like Pandas and Scikit-learn make this easier.\nStart with basic algorithms before exploring advanced architectures.\nStrong fundamentals create better AI Engineers.",
+    "likes": 890,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Machine Learning", "Python"]
+  },
+  {
+    "post_text": "Large Language Models are transforming technology.\nThey power chatbots, assistants, and intelligent applications.\nUnderstanding transformers is important for AI Engineers.\nLearn about tokens, attention, embeddings, and context windows.\nDo not just use AI tools. Understand how they work.",
+    "likes": 1560,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Large Language Models", "Generative AI"]
+  },
+  {
+    "post_text": "Prompt Engineering is an important AI skill.\nA poorly written prompt can produce confusing results.\nA well-structured prompt provides context and clear instructions.\nExperiment with zero-shot and few-shot prompting.\nSmall improvements in prompts can make a big difference.",
+    "likes": 740,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Prompt Engineering", "Large Language Models"]
+  },
+  {
+    "post_text": "Building an AI chatbot with your own documents?\nRetrieval-Augmented Generation can help you achieve this.\nRAG combines information retrieval with Large Language Models.\nLearn document loading, chunking, embeddings, and vector search.\nRAG is a valuable skill for practical AI applications.",
+    "likes": 2100,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["RAG", "Generative AI"]
+  },
+  {
+    "post_text": "LangChain makes building LLM applications easier.\nIt provides components for prompts, models, and retrievers.\nYou can combine these components to create AI workflows.\nStart with PromptTemplate and model integration.\nThen explore chains, retrievers, and agents.",
+    "likes": 980,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["LangChain", "Large Language Models"]
+  },
+  {
+    "post_text": "AI Agents are an exciting area of Generative AI.\nAgents can use tools to perform different tasks.\nThey can interact with APIs and external information.\nLearn about tool calling and agent orchestration.\nStart with a simple agent before building complex systems.",
+    "likes": 1870,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["AI Agents", "Generative AI"]
+  },
+  {
+    "post_text": "Python is one of the most useful languages for AI.\nNumPy and Pandas help with data processing.\nScikit-learn supports traditional machine learning.\nPyTorch and TensorFlow support deep learning.\nLangChain helps build applications powered by LLMs.",
+    "likes": 1120,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Python", "AI Engineering"]
+  },
+  {
+    "post_text": "Vector databases play an important role in AI applications.\nThey store vector embeddings for similarity search.\nThis makes them useful for semantic search and RAG.\nLearn about indexing and similarity metrics.\nUnderstanding vector databases improves your AI skills.",
+    "likes": 1340,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Vector Databases", "RAG"]
+  },
+  {
+    "post_text": "Fine-tuning and RAG solve different problems.\nRAG provides external information during inference.\nFine-tuning updates model parameters using training examples.\nThe right approach depends on application requirements.\nConsider cost, latency, data freshness, and performance.",
+    "likes": 1650,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Fine-Tuning", "RAG"]
+  },
+  {
+    "post_text": "Deep Learning is behind many modern AI breakthroughs.\nNeural networks learn patterns from large datasets.\nUnderstanding layers and activation functions is important.\nStart with simple neural networks before transformers.\nPractical experiments strengthen your understanding.",
+    "likes": 820,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Deep Learning", "Machine Learning"]
+  },
+  {
+    "post_text": "Building an LLM application is not just about generating text.\nYou also need to think about reliability and evaluation.\nHallucinations can reduce user trust in AI systems.\nTest your application with realistic questions.\nResponsible AI development starts with careful evaluation.",
+    "likes": 1430,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["LLM Evaluation", "AI Engineering"]
+  },
+  {
+    "post_text": "MLOps helps take machine learning models into production.\nTraining a model is only one part of the journey.\nProduction systems need monitoring and versioning.\nData pipelines and deployment workflows are important.\nBuild models that work beyond your local notebook.",
+    "likes": 760,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["MLOps", "Machine Learning"]
+  },
+  {
+    "post_text": "Natural Language Processing helps computers understand language.\nIt powers translation and text classification applications.\nModern NLP systems often use transformer architectures.\nLearn tokenization and embeddings as a starting point.\nNLP continues to create exciting opportunities in AI.",
+    "likes": 930,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Natural Language Processing", "Deep Learning"]
+  },
+  {
+    "post_text": "Computer Vision allows machines to understand images.\nIt is used in image classification and object detection.\nDeep learning has improved computer vision systems.\nStart by learning convolutional neural networks.\nExperiment with real image datasets and applications.",
+    "likes": 670,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Computer Vision", "Deep Learning"]
+  },
+  {
+    "post_text": "AI Engineering seekhna initially overwhelming lag sakta hai.\nItne saare tools aur frameworks available hain.\nLekin aapko sab kuch ek din mein master nahi karna.\nStart with Python, Machine Learning, and LLM basics.\nSmall projects banao aur consistently learn karte raho.",
+    "likes": 1950,
+    "line_count": 5,
+    "language": "Hinglish",
+    "tags": ["AI Engineering", "Machine Learning"]
+  },
+  {
+    "post_text": "Embeddings are important in modern Generative AI.\nThey convert text into numerical representations.\nThey help applications understand semantic similarity.\nThey are widely used in search and retrieval systems.\nStart experimenting with different embedding models.",
+    "likes": 1080,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Embeddings", "Generative AI"]
+  },
+  {
+    "post_text": "AI application development requires more than a powerful model.\nGood software architecture is equally important.\nThink about data flow, APIs, and error handling.\nMonitor response times and application costs.\nGreat AI products combine intelligence with engineering.",
+    "likes": 1520,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["AI Engineering", "LLM Applications"]
+  },
+  {
+    "post_text": "Open-source AI models create opportunities for developers.\nThey allow engineers to experiment with different architectures.\nCompare model performance and memory requirements.\nExplore deployment and inference options.\nChoose models according to your application needs.",
+    "likes": 880,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Open-Source AI", "Large Language Models"]
+  },
+  {
+    "post_text": "Building a chatbot is a great beginner AI project.\nStart with a simple LLM API integration.\nAdd conversation history to maintain context.\nThen explore document retrieval using RAG.\nImprove the experience with testing and error handling.",
+    "likes": 1760,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["AI Chatbots", "RAG"]
+  },
+  {
+    "post_text": "Data quality has a major impact on machine learning.\nEven advanced models struggle with poor-quality data.\nUnderstand missing values and inconsistent formats.\nPerform exploratory data analysis before training.\nClean data creates a stronger foundation for AI systems.",
+    "likes": 690,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["Data Science", "Machine Learning"]
+  },
+  {
+    "post_text": "AI Agents need more than powerful language models.\nThey require clear instructions and suitable tools.\nTool calling allows agents to interact with external systems.\nMemory can maintain useful context across interactions.\nReliable AI agents are designed and evaluated carefully.",
+    "likes": 2010,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["AI Agents", "Large Language Models"]
+  },
+  {
+    "post_text": "RAG is useful for knowledge-based AI applications.\nImagine asking questions about your own PDF documents.\nA RAG system retrieves relevant document sections.\nThe LLM uses that context to generate an answer.\nHave you built a RAG application yet?",
+    "likes": 2340,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["RAG", "AI Chatbots"]
+  },
+  {
+    "post_text": "Generative AI seekhne ke liye curiosity zaroori hai.\nDocumentation read karo instead of only watching tutorials.\nDifferent LLM providers aur models experiment karo.\nReal-world problems solve karne wale projects banao.\nApni progress share karo aur consistently improve karte raho.",
+    "likes": 1290,
+    "line_count": 5,
+    "language": "Hinglish",
+    "tags": ["Generative AI", "AI Engineering"]
+  },
+  {
+    "post_text": "The future of software engineering will include AI workflows.\nDevelopers can use LLMs to assist with coding.\nAI tools can support research and data analysis.\nSoftware engineering fundamentals remain essential.\nCombine programming skills with practical AI knowledge.",
+    "likes": 2680,
+    "line_count": 5,
+    "language": "English",
+    "tags": ["AI Engineering", "Generative AI"]
+  }
+]
